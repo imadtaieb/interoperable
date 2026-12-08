@@ -46,6 +46,7 @@
 - [VibeOffice](https://vibeoffice.work/): .docx, .xlsx, .pptx, .md, .csv
 - [Voice Inbox](https://voiceinbox.com/): .md, git
 - [VT Code](https://github.com/vinhnx/vtcode): .md, .toml, .json, .jsonl, git, mcp, acp
+- [Windo](https://trywindo.com/): .md, .json, .jsonl, .sqlite, mcp
 - [Writer Computer](https://writer.computer/): .md
 - [Yap](https://yap.tools/): mcp
 - [Zeku](https://zeku.dev/): .md, .mdx, .json, .yaml, git
